@@ -7,18 +7,39 @@
   "tint": "#ff4f9a",
   "status": "disponivel",
   "category": "utilitarios",
-  "topics": ["sem-anuncios", "sem-rastreio"],
-  "platforms": ["Mac"],
-  "languages": ["en", "zh-Hans", "hi", "es", "ar", "fr", "bn", "pt-PT", "pt-BR", "ru", "id", "ur", "de", "ja", "mr"],
+  "topics": [
+    "sem-anuncios",
+    "sem-rastreio"
+  ],
+  "platforms": [
+    "Mac"
+  ],
+  "languages": [
+    "en",
+    "zh-Hans",
+    "hi",
+    "es",
+    "ar",
+    "fr",
+    "bn",
+    "pt-PT",
+    "pt-BR",
+    "ru",
+    "id",
+    "ur",
+    "de",
+    "ja",
+    "mr"
+  ],
   "pt": {
     "tagline": "O que está a tocar, mesmo no notch.",
-    "text": "Mostra a música ou o vídeo que está a tocar em qualquer app (Apple Music, Spotify, YouTube no browser, podcasts) numa pequena ilha preta à volta do notch, ou no topo do ecrã nos Macs sem notch. Passa o rato por cima para ver os controlos, solta-a numa janela flutuante que vai para um canto do ecrã ou abre-a em ecrã inteiro, com efeitos que se mexem com a música. Grátis, sem conta, sem anúncios e sem rastreio.",
+    "text": "Mostra a música ou o vídeo que está a tocar em qualquer app (Apple Music, Spotify, YouTube no browser, podcasts) numa pequena ilha preta à volta do notch, ou no topo do ecrã nos Macs sem notch. Passa o rato por cima para ver os controlos, incluindo repetir, solta-a numa janela flutuante ou abre-a em ecrã inteiro, com efeitos que se mexem com a música. Partilha o notch com outras apps de notch, sem se taparem. Grátis, sem conta, sem anúncios e sem rastreio.",
     "platformsNote": "macOS 14 ou mais recente",
     "note": ""
   },
   "en": {
     "tagline": "What's playing, right in the notch.",
-    "text": "Shows the music or video playing in any app (Apple Music, Spotify, YouTube in your browser, podcasts) as a small black island around the notch, or at the top of the screen on Macs without one. Point at it to see the controls, pull it out into a floating window that settles in a corner, or open it full screen with effects that move with the music. Free, with no account, no ads and no tracking.",
+    "text": "Shows the music or video playing in any app (Apple Music, Spotify, YouTube in your browser, podcasts) as a small black island around the notch, or at the top of the screen on Macs without one. Point at it to see the controls, including repeat, pull it out into a floating window, or open it full screen with effects that move with the music. Shares the notch with other notch apps, so they never cover each other. Free, with no account, no ads and no tracking.",
     "platformsNote": "macOS 14 or later",
     "note": ""
   },

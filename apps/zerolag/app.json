@@ -7,18 +7,41 @@
   "tint": "#3b6ef0",
   "status": "em-breve",
   "category": "utilitarios",
-  "topics": ["rede", "sem-anuncios", "sem-rastreio"],
-  "platforms": ["iPhone", "iPad"],
-  "languages": null,
+  "topics": [
+    "rede",
+    "sem-anuncios",
+    "sem-rastreio"
+  ],
+  "platforms": [
+    "iPhone",
+    "iPad"
+  ],
+  "languages": [
+    "pt-PT",
+    "en",
+    "es",
+    "fr",
+    "de",
+    "pt-BR",
+    "ru",
+    "zh-Hans",
+    "ja",
+    "ko",
+    "hi",
+    "bn",
+    "id",
+    "ar",
+    "ur"
+  ],
   "pt": {
     "tagline": "DNS rápido e privado para jogar.",
-    "text": "DNS rápido e privado, ligado com um toque. Mede o ping, o jitter e a perda de pacotes até às regiões dos servidores de jogos e dá conselhos para a tua rede. O DNS não baixa o ping do jogo, mas a ligação fica mais rápida a começar e mais privada.",
+    "text": "DNS rápido e privado, ligado com um toque, com quatro modos: Automático, Jogar, Privado e Família. O modo Jogar testa a estabilidade de cada servidor antes de escolher, e o Privado bloqueia anúncios e rastreadores em apps e sites. Avisa em Wi-Fi abertas e mede o ping até aos servidores de jogos, com widgets e botão no Centro de Controlo. Grátis, com o ZeroLag Pro opcional.",
     "platformsNote": "iOS 18 ou mais recente",
     "note": "Em testes no TestFlight"
   },
   "en": {
     "tagline": "Fast, private DNS for gaming.",
-    "text": "Fast, private DNS, switched on with one tap. It measures ping, jitter and packet loss to game-server regions and gives advice for your network. DNS won't lower your in-game ping, but connections start faster and stay more private.",
+    "text": "Fast, private DNS, switched on with one tap, with four modes: Automatic, Play, Private and Family. Play mode tests each server's stability before choosing, and Private blocks ads and trackers in apps and websites. It warns you on open Wi-Fi and measures ping to game servers, with widgets and a Control Center button. Free, with optional ZeroLag Pro.",
     "platformsNote": "iOS 18 or later",
     "note": "In TestFlight testing"
   },

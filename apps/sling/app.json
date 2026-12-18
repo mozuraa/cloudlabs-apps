@@ -7,23 +7,42 @@
   "tint": "#f86739",
   "status": "em-breve",
   "category": "jogos",
-  "topics": ["arcada", "sem-anuncios"],
-  "platforms": ["iPhone"],
-  "languages": null,
+  "topics": [
+    "arcada"
+  ],
+  "platforms": [
+    "iPhone"
+  ],
+  "languages": [
+    "pt-PT",
+    "en",
+    "es",
+    "fr",
+    "de",
+    "ru",
+    "ja",
+    "zh-Hans",
+    "ar",
+    "hi",
+    "bn",
+    "mr",
+    "ur",
+    "id"
+  ],
   "pt": {
     "tagline": "Puxa, larga e voa.",
-    "text": "Um jogo vertical de fisga: puxas o Sling para baixo, largas e ele voa até ao próximo orb de ferrofluido, que o agarra no ar. Pelo caminho há inimigos, serras, portais e orbs de gelo. Modo infinito, 30 níveis em três mundos, desafio diário e cinco modos extra.",
+    "text": "Um jogo vertical de fisga: puxas o Sling para baixo, largas e ele voa até ao próximo orb de ferrofluido, que o agarra no ar. Pelo caminho há inimigos, serras, portais e orbs de gelo, com fundos vivos que mudam com a altitude. Modo infinito, 30 níveis em três mundos, desafio diário e cinco modos extra. Grátis, com gemas e a subscrição Sling+; os anúncios são sempre opcionais, só para uma segunda oportunidade ou gemas extra.",
     "platformsNote": "",
-    "note": "Em testes no TestFlight"
+    "note": "Em testes no TestFlight; na App Store vai chamar-se Sling! Up"
   },
   "en": {
     "tagline": "Pull, release, fly.",
-    "text": "A vertical slingshot game: pull Sling down, let go and it flies to the next ferrofluid orb, which catches it mid-air. Along the way there are enemies, saws, portals and ice orbs. Endless mode, 30 levels across three worlds, a daily challenge and five extra modes.",
+    "text": "A vertical slingshot game: pull Sling down, let go and it flies to the next ferrofluid orb, which catches it mid-air. Along the way there are enemies, saws, portals and ice orbs, with living backgrounds that change with altitude. Endless mode, 30 levels across three worlds, a daily challenge and five extra modes. Free, with gems and the Sling+ subscription; ads are always optional, only for a second chance or extra gems.",
     "platformsNote": "",
-    "note": "In TestFlight testing"
+    "note": "In TestFlight testing; on the App Store it will be called Sling! Up"
   },
   "links": {
-    "site": null,
+    "site": "https://slinggame.pages.dev",
     "webApp": null,
     "download": null,
     "appStore": null

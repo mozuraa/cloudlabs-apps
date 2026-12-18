@@ -1,26 +1,50 @@
 {
   "id": "dare-for-two",
-  "name": "Dare for Two",
+  "name": "Between Us",
   "order": 2,
   "icon": "icon.png",
-  "iconInset": true,
-  "tint": "#e2503a",
+  "iconInset": false,
+  "tint": "#e0453a",
   "status": "em-breve",
   "category": "jogos",
-  "topics": ["casais", "sem-anuncios", "sem-rastreio"],
-  "platforms": ["Mac", "iPhone", "iPad"],
-  "languages": null,
+  "topics": [
+    "casais",
+    "sem-anuncios",
+    "sem-rastreio"
+  ],
+  "platforms": [
+    "Mac",
+    "iPhone",
+    "iPad"
+  ],
+  "languages": [
+    "en",
+    "es",
+    "pt-BR",
+    "pt-PT",
+    "fr",
+    "de",
+    "it",
+    "ru",
+    "ja",
+    "ko",
+    "zh-Hans",
+    "id",
+    "tr",
+    "hi",
+    "ar"
+  ],
   "pt": {
     "tagline": "Começa leve. Aquece até onde quiserem.",
-    "text": "Um jogo de cartas para casais: começa leve e vai aquecendo, só até onde os dois quiserem. 300 cartas em quatro baralhos, sem contas, sem anúncios e sem rastreio.",
+    "text": "Um jogo de cartas para casais: começa leve e vai aquecendo, só até onde os dois quiserem. 300 cartas em quatro baralhos, sem contas, sem anúncios e sem rastreio. O modo Party, para jogar em grupo, cada um no seu telemóvel, está a caminho.",
     "platformsNote": "",
-    "note": "Para maiores de 18"
+    "note": "Para maiores de 18 · Em testes no TestFlight"
   },
   "en": {
     "tagline": "Starts light. Warms up as far as you both want.",
-    "text": "A card game for couples: it starts light and warms up, only as far as you both want. 300 cards in four decks, no accounts, no ads and no tracking.",
+    "text": "A card game for couples: it starts light and warms up, only as far as you both want. 300 cards in four decks, no accounts, no ads and no tracking. Party mode, to play as a group with everyone on their own phone, is on its way.",
     "platformsNote": "",
-    "note": "18+ only"
+    "note": "18+ only · In TestFlight testing"
   },
   "links": {
     "site": "https://darefortwo.pages.dev",

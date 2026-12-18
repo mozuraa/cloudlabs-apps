@@ -16,15 +16,15 @@ Um orbe com olhos que fica por cima de todas as janelas e abre o assistente de I
 
 <br clear="left">
 
-## Dare for Two
+## Between Us
 
-<img src="apps/dare-for-two/icon.png" alt="Ícone do Dare for Two" width="88" align="left">
+<img src="apps/dare-for-two/icon.png" alt="Ícone do Between Us" width="88" align="left">
 
-Um jogo de cartas para casais: começa leve e vai aquecendo, só até onde os dois quiserem. 300 cartas em quatro baralhos, sem contas, sem anúncios e sem rastreio. Para maiores de 18.
+Antes chamava-se Dare for Two. Um jogo de cartas para casais: começa leve e vai aquecendo, só até onde os dois quiserem. 300 cartas em quatro baralhos, sem contas, sem anúncios e sem rastreio. O modo Party, para jogar em grupo com cada pessoa no seu telemóvel, está a caminho. Em 15 idiomas, grátis com uma compra única que desbloqueia tudo. Para maiores de 18.
 
 **Plataformas:** iPhone · iPad · Mac
 
-[Site](https://darefortwo.pages.dev) · Código fechado · App Store — em breve (ainda não submetida à Apple)
+[Site](https://darefortwo.pages.dev) · Código fechado · App Store — em breve (em testes no TestFlight)
 
 <br clear="left">
 
@@ -104,7 +104,7 @@ Código fechado · App Store — em breve (em testes no TestFlight)
 
 <img src="apps/zerolag/icon.png" alt="Ícone do ZeroLag" width="88" align="left">
 
-DNS rápido e privado para jogar, ligado com um toque. Mede o ping, o jitter e a perda de pacotes até às regiões de servidores de jogos e dá conselhos para a tua rede. O DNS não baixa o ping do jogo, mas tornas a ligação mais rápida a começar e mais privada, e sabes exatamente como está a tua rede. Três ligações base são grátis. O ZeroLag Pro, por subscrição, junta o Modo Jogo, o modo automático, ligações com bloqueio de anúncios, privacidade e filtro para a família, DNS próprio, widgets, temas e histórico no iCloud. Em 15 idiomas, sem contas, sem anúncios e sem rastreio.
+DNS rápido e privado para jogar, ligado com um toque, com quatro modos: Automático, Jogar, Privado e Família. O modo Jogar testa a estabilidade de cada servidor antes de escolher, e o Privado bloqueia anúncios e rastreadores em apps e sites. Avisa em Wi-Fi abertas e mede o ping, o jitter e a perda de pacotes até às regiões de servidores de jogos e dá conselhos para a tua rede. O DNS não baixa o ping do jogo, mas tornas a ligação mais rápida a começar e mais privada, e sabes exatamente como está a tua rede. Três ligações base são grátis. O ZeroLag Pro, por subscrição, junta o Modo Jogo, o modo automático, ligações com bloqueio de anúncios, privacidade e filtro para a família, DNS próprio, widgets, temas e histórico no iCloud. Em 15 idiomas, sem contas, sem anúncios e sem rastreio.
 
 **Plataformas:** iPhone · iPad (iOS 18 ou mais recente)
 
@@ -116,11 +116,11 @@ DNS rápido e privado para jogar, ligado com um toque. Mede o ping, o jitter e a
 
 <img src="apps/sling/icon.png" alt="Ícone do Sling!" width="88" align="left">
 
-Um jogo vertical de fisga: puxas o Sling para baixo, largas e ele voa até ao próximo orb de ferrofluido, que o agarra no ar. Pelo caminho há inimigos, serras, dardos, portais, canhões e orbs de gelo onde escorregas. Infinito cada vez mais difícil, 30 níveis em três mundos, desafio diário e os modos Lava, Contra-relógio, Escuridão, Caos e Zen. Seis power-ups, 14 skins, ranking diário, semanal e de sempre e 14 idiomas. Sem anúncios; as compras na app (gemas e o passe mensal Sling+) são opcionais.
+Um jogo vertical de fisga: puxas o Sling para baixo, largas e ele voa até ao próximo orb de ferrofluido, que o agarra no ar. Pelo caminho há inimigos, serras, dardos, portais, canhões e orbs de gelo onde escorregas. Infinito cada vez mais difícil, 30 níveis em três mundos, desafio diário e os modos Lava, Contra-relógio, Escuridão, Caos e Zen. Fundos vivos que mudam com a altitude, seis power-ups, 14 skins, ranking diário, semanal e de sempre e 14 idiomas. Grátis: as compras na app (gemas e o passe mensal Sling+) são opcionais, e os anúncios também, só para quem quer uma segunda oportunidade ou gemas extra. Na App Store vai chamar-se Sling! Up.
 
 **Plataformas:** iPhone
 
-Código fechado · App Store — em breve (em testes no TestFlight)
+[Site](https://slinggame.pages.dev) · Código fechado · App Store — em breve (em testes no TestFlight)
 
 <br clear="left">
 
@@ -128,7 +128,7 @@ Código fechado · App Store — em breve (em testes no TestFlight)
 
 <img src="apps/dynamic-player/icon.png" alt="Ícone do Dynamic Player" width="88" align="left">
 
-Mostra a música ou o vídeo que está a tocar em qualquer app (Apple Music, Spotify, YouTube no browser, podcasts) numa pequena ilha preta à volta do notch, ou no topo do ecrã nos Macs sem notch. Passa o rato por cima para ver os controlos, solta-a numa janela flutuante que vai para um canto do ecrã ou abre-a em ecrã inteiro, com efeitos que se mexem com a música. Grátis, sem conta, sem anúncios e sem rastreio.
+Mostra a música ou o vídeo que está a tocar em qualquer app (Apple Music, Spotify, YouTube no browser, podcasts) numa pequena ilha preta à volta do notch, ou no topo do ecrã nos Macs sem notch. Passa o rato por cima para ver os controlos (incluindo repetir), solta-a numa janela flutuante que vai para um canto do ecrã ou abre-a em ecrã inteiro, com efeitos que se mexem com a música. Partilha o notch com outras apps de notch, sem se taparem. Grátis, sem conta, sem anúncios e sem rastreio.
 
 **Plataformas:** Mac (macOS 14 ou mais recente)
 
@@ -138,12 +138,24 @@ Mostra a música ou o vídeo que está a tocar em qualquer app (Apple Music, Spo
 
 ---
 
+## Droid Check
+
+<img src="apps/droid-check/icon.png" alt="Ícone do Droid Check" width="88" align="left">
+
+Verifica o Android em segundos e diz, em palavras simples, que apps são perigosas: as que fingem ser o banco ou uma atualização, leem as mensagens ou não deixam ser apagadas. Ajuda a apagá-las passo a passo, apaga logo os ficheiros perigosos que chegam e bloqueia sites falsos. Tudo é verificado no telemóvel.
+
+**Plataformas:** Android (8 ou mais recente, instala-se fora da Play Store)
+
+Código fechado · Em breve
+
+<br clear="left">
+
 ## Resumo
 
 | App | Plataformas | Idiomas | Estado | Links |
 |---|---|---|---|---|
 | Orbe | Mac, Windows, iPhone | — | Disponível no Mac e no Windows; iPhone fora da UE | [Site](https://get-orbe.com) · [Download](https://get-orbe.com/instalar) · [App Store](https://apps.apple.com/app/id6832077642) |
-| Dare for Two | iPhone, iPad, Mac | — | Em breve | [Site](https://darefortwo.pages.dev) · App Store — em breve (ainda não submetida) |
+| Between Us (ex-Dare for Two) | iPhone, iPad, Mac | 15 | Em breve | [Site](https://darefortwo.pages.dev) · App Store — em breve (em testes no TestFlight) |
 | OpenLater | iPhone, iPad, Mac | 14 | Em breve | [Site](https://openlater-app.vercel.app) · App Store — em breve (à espera de revisão) |
 | Rich Light | iPhone | 14 | Em breve | [Site](https://richlight.vercel.app) · App Store — em breve (à espera de revisão) |
 | Ma 間 | iPhone, iPad, Mac, Web | 14 | Temporizador disponível na web | [Site](https://mapomodoro.pages.dev) · App Store — em breve (em testes no TestFlight) |
@@ -151,8 +163,9 @@ Mostra a música ou o vídeo que está a tocar em qualquer app (Apple Music, Spo
 | Sereno | iPhone, iPad, Mac | 14 | Em breve | [Site](https://sereno-brown.vercel.app) · App Store — em breve (em testes no TestFlight) |
 | Tilepaw | iPhone, iPad | 8 | Em breve | App Store — em breve (em testes no TestFlight) |
 | ZeroLag | iPhone, iPad | 15 | Em breve | [Site](https://zerolag-app.vercel.app) · App Store — em breve (em testes no TestFlight) |
-| Sling! | iPhone | 14 | Em breve | App Store — em breve (em testes no TestFlight) |
-| Dynamic Player | Mac | 14 | Disponível | [Site](https://dynamic-player.pages.dev) · [Download](https://github.com/mozuraa/dynamic-player-releases/releases/latest/download/Dynamic-Player.dmg) |
+| Sling! | iPhone | 14 | Em breve | [Site](https://slinggame.pages.dev) · App Store — em breve (em testes no TestFlight) |
+| Dynamic Player | Mac | 15 | Disponível | [Site](https://dynamic-player.pages.dev) · [Download](https://github.com/mozuraa/dynamic-player-releases/releases/latest/download/Dynamic-Player.dmg) |
+| Droid Check | Android | 1 | Em breve | — |
 
 Na União Europeia ainda nenhuma app está à venda na App Store: a Apple está a verificar o registo de comerciante exigido pelo Digital Services Act. Fora da UE, o Orbe já está disponível.
 
