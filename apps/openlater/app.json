@@ -5,10 +5,18 @@
   "icon": "icon.png",
   "iconInset": false,
   "tint": "#a49d93",
-  "status": "em-breve",
+  "status": "disponivel",
   "category": "estilo-de-vida",
-  "topics": ["memorias", "sem-anuncios", "sem-rastreio"],
-  "platforms": ["Mac", "iPhone", "iPad"],
+  "topics": [
+    "memorias",
+    "sem-anuncios",
+    "sem-rastreio"
+  ],
+  "platforms": [
+    "Mac",
+    "iPhone",
+    "iPad"
+  ],
   "languages": null,
   "pt": {
     "tagline": "Guarda hoje. Abre mais tarde.",
@@ -26,7 +34,7 @@
     "site": "https://openlater-app.vercel.app",
     "webApp": null,
     "download": null,
-    "appStore": null
+    "appStore": "https://apps.apple.com/app/id6832404538"
   },
   "source": "fechado"
 }

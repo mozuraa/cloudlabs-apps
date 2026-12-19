@@ -12,7 +12,7 @@ Um orbe com olhos que fica por cima de todas as janelas e abre o assistente de I
 
 **Plataformas:** Mac (macOS 13 ou mais recente) · Windows 10 e 11 · iPhone
 
-[Site](https://get-orbe.com) · [Download para Mac e Windows](https://get-orbe.com/instalar) · Código fechado · [App Store](https://apps.apple.com/app/id6832077642) (iPhone; na UE assim que a Apple aprovar o registo DSA)
+[Site](https://get-orbe.com) · [Download para Mac e Windows](https://get-orbe.com/instalar) · Código fechado · [App Store](https://apps.apple.com/app/id6832077642) (iPhone)
 
 <br clear="left">
 
@@ -36,7 +36,7 @@ Uma caixa de lembranças pessoal: tiras fotos, gravas vídeos e notas de voz ou 
 
 **Plataformas:** iPhone · iPad · Mac
 
-[Site](https://openlater-app.vercel.app) · Código fechado · App Store — em breve (à espera de revisão pela Apple)
+[Site](https://openlater-app.vercel.app) · Código fechado · [App Store](https://apps.apple.com/app/id6832404538)
 
 <br clear="left">
 
@@ -60,7 +60,7 @@ Um temporizador Pomodoro calmo, com um ensō pintado a pincel no centro. Tudo o 
 
 **Plataformas:** iPhone · iPad · Mac · Web (temporizador no site)
 
-[Site e temporizador web](https://mapomodoro.pages.dev) · Código fechado · App Store — em breve (em testes no TestFlight)
+[Site e temporizador web](https://mapomodoro.pages.dev) · Código fechado · [App Store](https://apps.apple.com/app/id6834584103) (Mac; iPhone e iPad em testes no TestFlight)
 
 <br clear="left">
 
@@ -166,11 +166,11 @@ Código fechado · App Store — em breve (em testes no TestFlight)
 
 | App | Plataformas | Idiomas | Estado | Links |
 |---|---|---|---|---|
-| Orbe | Mac, Windows, iPhone | — | Disponível no Mac e no Windows; iPhone fora da UE | [Site](https://get-orbe.com) · [Download](https://get-orbe.com/instalar) · [App Store](https://apps.apple.com/app/id6832077642) |
+| Orbe | Mac, Windows, iPhone | — | Disponível | [Site](https://get-orbe.com) · [Download](https://get-orbe.com/instalar) · [App Store](https://apps.apple.com/app/id6832077642) |
 | Between Us (ex-Dare for Two) | iPhone, iPad, Mac | 15 | Em breve | [Site](https://darefortwo.pages.dev) · App Store — em breve (em testes no TestFlight) |
-| OpenLater | iPhone, iPad, Mac | 14 | Em breve | [Site](https://openlater-app.vercel.app) · App Store — em breve (à espera de revisão) |
+| OpenLater | iPhone, iPad, Mac | 14 | Disponível | [Site](https://openlater-app.vercel.app) · [App Store](https://apps.apple.com/app/id6832404538) |
 | Rich Light | iPhone | 14 | Em breve | [Site](https://richlight.vercel.app) · App Store — em breve (à espera de revisão) |
-| Ma 間 | iPhone, iPad, Mac, Web | 14 | Temporizador disponível na web | [Site](https://mapomodoro.pages.dev) · App Store — em breve (em testes no TestFlight) |
+| Ma 間 | iPhone, iPad, Mac, Web | 14 | Disponível no Mac e na web; iPhone e iPad em breve | [Site](https://mapomodoro.pages.dev) · [App Store](https://apps.apple.com/app/id6834584103) |
 | Lume | iPad, iPhone, Mac | — | Em breve | App Store — em breve (em testes no TestFlight) |
 | Sereno | iPhone, iPad, Mac | 14 | Em breve | [Site](https://sereno-brown.vercel.app) · App Store — em breve (em testes no TestFlight) |
 | Tilepaw | iPhone, iPad | 8 | Em breve | App Store — em breve (em testes no TestFlight) |
@@ -180,7 +180,7 @@ Código fechado · App Store — em breve (em testes no TestFlight)
 | Droid Check | Android | 1 | Em breve | — |
 | Shoji | iPhone, iPad, Mac | 16 | Em breve | App Store — em breve (em testes no TestFlight) |
 
-Na União Europeia ainda nenhuma app está à venda na App Store: a Apple está a verificar o registo de comerciante exigido pelo Digital Services Act. Fora da UE, o Orbe já está disponível.
+As apps já disponíveis na App Store estão à venda também na União Europeia.
 
 Idiomas: número de idiomas da app (— quando ainda não foi confirmado).
 
