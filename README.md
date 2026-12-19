@@ -150,6 +150,18 @@ Código fechado · Em breve
 
 <br clear="left">
 
+## Shoji
+
+<img src="apps/shoji/icon.png" alt="Ícone do Shoji" width="88" align="left">
+
+Um navegador calmo para iPhone, iPad e Mac, com uma paisagem zen na página inicial. Bloqueia anúncios e rastreadores, os separadores privados abrem-se atrás de portas de papel e apagam-se ao fechar, e a sincronização opcional vai cifrada para o teu iCloud ou Google Drive. Grátis, sem contas e sem rastreio; o Shoji Plus é uma compra única opcional, só para personalizar o aspeto. Em 16 idiomas.
+
+**Plataformas:** iPhone · iPad (iOS 17 ou mais recente) · Mac (macOS 15.4 ou mais recente)
+
+Código fechado · App Store — em breve (em testes no TestFlight)
+
+<br clear="left">
+
 ## Resumo
 
 | App | Plataformas | Idiomas | Estado | Links |
@@ -166,6 +178,7 @@ Código fechado · Em breve
 | Sling! | iPhone | 14 | Em breve | [Site](https://slinggame.pages.dev) · App Store — em breve (em testes no TestFlight) |
 | Dynamic Player | Mac | 15 | Disponível | [Site](https://dynamic-player.pages.dev) · [Download](https://github.com/mozuraa/dynamic-player-releases/releases/latest/download/Dynamic-Player.dmg) |
 | Droid Check | Android | 1 | Em breve | — |
+| Shoji | iPhone, iPad, Mac | 16 | Em breve | App Store — em breve (em testes no TestFlight) |
 
 Na União Europeia ainda nenhuma app está à venda na App Store: a Apple está a verificar o registo de comerciante exigido pelo Digital Services Act. Fora da UE, o Orbe já está disponível.
 

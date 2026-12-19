@@ -1,0 +1,56 @@
+{
+  "id": "shoji",
+  "name": "Shoji",
+  "order": 13,
+  "icon": "icon.png",
+  "iconInset": false,
+  "tint": "#6e5a44",
+  "status": "em-breve",
+  "category": "utilitarios",
+  "topics": [
+    "sem-anuncios",
+    "sem-rastreio"
+  ],
+  "platforms": [
+    "iPhone",
+    "iPad",
+    "Mac"
+  ],
+  "languages": [
+    "en",
+    "pt-PT",
+    "pt-BR",
+    "es",
+    "fr",
+    "de",
+    "ru",
+    "zh-Hans",
+    "zh-Hant",
+    "ja",
+    "hi",
+    "bn",
+    "mr",
+    "ar",
+    "ur",
+    "id"
+  ],
+  "pt": {
+    "tagline": "Navegar com calma, em privado.",
+    "text": "Um navegador calmo para iPhone, iPad e Mac, com uma paisagem zen na página inicial. Bloqueia anúncios e rastreadores, os separadores privados abrem-se atrás de portas de papel e apagam-se ao fechar, e a sincronização opcional vai cifrada para o teu iCloud ou Google Drive. Grátis, sem contas e sem rastreio; o Shoji Plus é uma compra única opcional, só para personalizar o aspeto.",
+    "platformsNote": "iOS 17 e macOS 15.4 ou mais recentes",
+    "note": "Em testes no TestFlight"
+  },
+  "en": {
+    "tagline": "Calm, private browsing.",
+    "text": "A calm browser for iPhone, iPad and Mac, with a zen landscape on the home page. It blocks ads and trackers, private tabs open behind paper doors and are erased when you close them, and optional sync goes encrypted to your own iCloud or Google Drive. Free, with no accounts and no tracking; Shoji Plus is an optional one-time purchase, only for customizing the look.",
+    "platformsNote": "iOS 17 and macOS 15.4 or later",
+    "note": "In TestFlight testing"
+  },
+  "links": {
+    "site": null,
+    "webApp": null,
+    "download": null,
+    "appStore": null
+  },
+  "source": "fechado"
+}
