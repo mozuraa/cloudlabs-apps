@@ -1,7 +1,7 @@
 {
   "id": "lume",
   "name": "Lume",
-  "order": 6,
+  "order": 12,
   "icon": "icon.png",
   "iconInset": false,
   "tint": "#e8a050",

@@ -1,0 +1,46 @@
+{
+  "id": "silverball-nights",
+  "name": "Silverball Nights",
+  "order": 6,
+  "icon": "icon.png",
+  "iconInset": false,
+  "tint": "#ffa62b",
+  "status": "em-breve",
+  "category": "jogos",
+  "topics": [
+    "arcada",
+    "sem-anuncios"
+  ],
+  "platforms": [
+    "iPhone",
+    "iPad"
+  ],
+  "languages": [
+    "pt-PT",
+    "en"
+  ],
+  "pt": {
+    "tagline": "Pinball retro de arcade, feito para o iPhone.",
+    "text": "Seis mesas originais, cada uma com peças e regras próprias, do recife de coral à ilha do vulcão. Física a sério, ecrã inteiro e um visor de segmentos como nas máquinas dos anos 90, com rankings no Game Center e um desafio diário igual para todos. Joga grátis com 2 mesas; as outras desbloqueias de uma vez, para sempre, sem anúncios nem subscrição.",
+    "platformsNote": "iOS 17 ou mais recente",
+    "note": "Em testes no TestFlight"
+  },
+  "en": {
+    "tagline": "Retro arcade pinball, made for iPhone.",
+    "text": "Six original tables, each with its own toys and rules, from a coral reef to a volcano island. Real physics, full screen and a 90s-style segment display, with Game Center leaderboards and a daily challenge that is the same for everyone. Play two tables free; unlock the rest once, forever, with no ads and no subscription.",
+    "platformsNote": "iOS 17 or later",
+    "note": "In TestFlight testing"
+  },
+  "links": {
+    "site": null,
+    "webApp": null,
+    "download": null,
+    "appStore": null
+  },
+  "screenshots": [
+    "1.png",
+    "2.png",
+    "3.png"
+  ],
+  "source": "fechado"
+}

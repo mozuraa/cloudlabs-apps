@@ -1,7 +1,7 @@
 {
   "id": "sereno",
   "name": "Sereno",
-  "order": 7,
+  "order": 13,
   "icon": "icon.png",
   "iconInset": false,
   "tint": "#203763",

@@ -1,7 +1,7 @@
 {
   "id": "rich-light",
   "name": "Rich Light",
-  "order": 4,
+  "order": 11,
   "icon": "icon.png",
   "iconInset": false,
   "tint": "#ffc72e",

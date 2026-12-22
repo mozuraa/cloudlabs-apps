@@ -1,7 +1,7 @@
 {
   "id": "dynamic-player",
   "name": "Dynamic Player",
-  "order": 11,
+  "order": 4,
   "icon": "icon.png",
   "iconInset": true,
   "tint": "#ff4f9a",

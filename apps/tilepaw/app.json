@@ -1,7 +1,7 @@
 {
   "id": "tilepaw",
   "name": "Tilepaw",
-  "order": 8,
+  "order": 14,
   "icon": "icon.png",
   "iconInset": false,
   "tint": "#a34527",

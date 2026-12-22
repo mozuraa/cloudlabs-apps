@@ -1,7 +1,7 @@
 {
   "id": "zerolag",
   "name": "ZeroLag",
-  "order": 9,
+  "order": 5,
   "icon": "icon.png",
   "iconInset": false,
   "tint": "#3b6ef0",

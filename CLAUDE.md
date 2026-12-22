@@ -2,6 +2,8 @@
 
 Este repositório é a **fonte única** das apps da CloudLabs. Daqui saem o README (montra no GitHub) e o site **cloudlabsdev.com**. Segue este guia sempre que te pedirem para adicionar uma app nova ou mudar uma existente, para que todas fiquem iguais.
 
+As regras gerais da CloudLabs estão em `../CLAUDE.md` e valem aqui (OK do Rafael, segredos, Git, línguas). Este ficheiro tem só as regras deste projeto.
+
 ## Idiomas — exigência
 
 - **O site cloudlabsdev.com é multilingue e tem de continuar a ser.** Hoje está em 14 idiomas: inglês (predefinido), chinês simplificado, hindi, espanhol, árabe, francês, bengali, português (Portugal), russo, indonésio, urdu, alemão, japonês e pidgin nigeriano. Nenhuma app aparece no site sem estar nos 14.

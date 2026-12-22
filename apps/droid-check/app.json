@@ -1,7 +1,7 @@
 {
   "id": "droid-check",
   "name": "Droid Check",
-  "order": 12,
+  "order": 10,
   "icon": "icon.png",
   "iconInset": false,
   "tint": "#2b6385",
@@ -18,8 +18,8 @@
     "pt-PT"
   ],
   "pt": {
-    "tagline": "Descubra as apps perigosas antes que façam estragos.",
-    "text": "Verifica o seu Android em segundos e diz-lhe, em palavras simples, que apps são perigosas: as que fingem ser o seu banco ou uma atualização, leem as suas mensagens ou não deixam ser apagadas. Ajuda a apagá-las passo a passo, apaga logo os ficheiros perigosos que chegam e bloqueia sites falsos. Tudo é verificado no telemóvel e a app atualiza-se sozinha.",
+    "tagline": "Descobre as apps perigosas antes que façam estragos.",
+    "text": "Verifica o teu Android em segundos e diz-te, em palavras simples, que apps são perigosas: as que fingem ser o teu banco ou uma atualização, leem as tuas mensagens ou não deixam ser apagadas. Ajuda a apagá-las passo a passo, apaga logo os ficheiros perigosos que chegam e bloqueia sites falsos. Tudo é verificado no telemóvel e a app atualiza-se sozinha.",
     "platformsNote": "Android 8 ou mais recente · instala-se fora da Play Store",
     "note": ""
   },
